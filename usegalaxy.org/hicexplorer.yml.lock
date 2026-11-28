@@ -53,6 +53,7 @@ tools:
   revisions:
   - 45a386d18509
   - 640e0e45518a
+  - d637779642e3
   - f8320df1866b
   - ff1af7bac1cb
   tool_panel_section_id: hicexplorer
@@ -80,6 +81,7 @@ tools:
   revisions:
   - 45a386d18509
   - 640e0e45518a
+  - d637779642e3
   - f8320df1866b
   - ff1af7bac1cb
   tool_panel_section_id: hicexplorer
@@ -144,6 +146,7 @@ tools:
   - 3ee5332bf57c
   - 4f9305d3bb34
   - 5dd1aae12f03
+  - dea3f41d2656
   - e03780179ee5
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -169,6 +172,7 @@ tools:
   owner: bgruening
   revisions:
   - 30d7390bc918
+  - 5710678db4bf
   - 62b720dceb56
   - 937b7b9832d0
   - ea19190ce5e0
@@ -196,6 +200,7 @@ tools:
   owner: bgruening
   revisions:
   - 07dd436ea686
+  - 304782b9a927
   - 4977f65da0ff
   - 5dfba24d7bdd
   - 77d8e0fd162a
@@ -241,6 +246,7 @@ tools:
   owner: bgruening
   revisions:
   - 32173084d53f
+  - 3f55296daae6
   - 55b013e59018
   - 908fa330b93b
   - c261b6b05ee3
@@ -325,6 +331,7 @@ tools:
   - 337705015ee8
   - b4e780e93c91
   - beb5b5917d2f
+  - d6af18556a1b
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicplotviewpoint

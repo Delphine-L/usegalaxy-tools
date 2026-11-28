@@ -108,6 +108,7 @@ tools:
   revisions:
   - 0b4bd722367d
   - 40102188d44e
+  - 47bf52277e6d
   - b401018e0614
   - fa4cf8d895f4
   tool_panel_section_id: presto
