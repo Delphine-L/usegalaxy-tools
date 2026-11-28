@@ -86,6 +86,7 @@ tools:
 - name: vcfflatten
   owner: devteam
   revisions:
+  - 4ab2e9409403
   - b24e368ae7b1
   - f285aa6bdcfb
   tool_panel_section_id: vcf_bcf
@@ -142,6 +143,7 @@ tools:
 - name: vcfannotategenotypes
   owner: devteam
   revisions:
+  - 3eacf0e5afd4
   - 70bc6ced57f7
   - 84959112d9a6
   tool_panel_section_id: vcf_bcf
@@ -158,6 +160,7 @@ tools:
   revisions:
   - 57a16b310fe8
   - a8a4f94aa321
+  - ae033778a61c
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfaddinfo
@@ -329,6 +332,7 @@ tools:
   - 3e0e55c628b8
   - 5b006286a458
   - 7cb9d0f396c3
+  - 8a617658cabe
   - 9473302f4588
   - af163c712539
   - b84fda8ebef0

@@ -176,6 +176,7 @@ tools:
   revisions:
   - 3d748954434b
   - 43cb7b5a6fe7
+  - 4f52a1835164
   - 7e8c677a7b71
   - 8db95f488f0f
   - be1fdce914c6
@@ -224,6 +225,7 @@ tools:
   revisions:
   - 43c146e25a43
   - 7608d5faee41
+  - 81aacdf3a656
   - 8b917923f7d4
   - b83fbc90161e
   - d45f092caf24
@@ -698,12 +700,14 @@ tools:
 - name: seurat_create
   owner: iuc
   revisions:
+  - 3672004ffdfb
   - af8bdeb89691
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: seurat_data
   owner: iuc
   revisions:
+  - 4a9e77e48da6
   - 4ec52a83ec82
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -716,6 +720,7 @@ tools:
 - name: seurat_plot
   owner: iuc
   revisions:
+  - b2818b72ebf9
   - fee4b4eb0ef5
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
