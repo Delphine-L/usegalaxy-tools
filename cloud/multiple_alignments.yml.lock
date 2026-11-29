@@ -33,6 +33,7 @@ tools:
   - 29662f643859
   - 5561a1193611
   - 60698466facd
+  - b03f8fcbd240
   tool_panel_section_id: multiple_alignments
   tool_panel_section_label: Multiple Alignments
 - name: mummer_mummer
@@ -47,6 +48,7 @@ tools:
   owner: iuc
   revisions:
   - 5c7e6ef78006
+  - 814ebb1fb04b
   - b3acbb3a6af0
   - e8fdceffea4c
   tool_panel_section_id: multiple_alignments
@@ -67,6 +69,7 @@ tools:
 - name: mmseqs2_easy_linclust_clustering
   owner: iuc
   revisions:
+  - 0a60a6d93d3b
   - b174c3405549
   tool_panel_section_id: multiple_alignments
   tool_panel_section_label: Multiple Alignments

@@ -170,6 +170,7 @@ tools:
 - name: dada2_plotqualityprofile
   owner: iuc
   revisions:
+  - 1b969ca2ef94
   - 4e469b758915
   - e7c2674e01fe
   tool_panel_section_id: metagenomic_analysis
@@ -221,6 +222,7 @@ tools:
   revisions:
   - 213a3fda0b91
   - 390bc2645138
+  - 635ee6ce366d
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_assigntaxonomyaddspecies

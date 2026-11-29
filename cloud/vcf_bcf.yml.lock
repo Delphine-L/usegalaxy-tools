@@ -6,6 +6,7 @@ tools:
 - name: bcftools_consensus
   owner: iuc
   revisions:
+  - 1df5daae11ed
   - 8aa352093d73
   - 9a260f6fab93
   - d6dc477167f8
@@ -17,6 +18,7 @@ tools:
   - 672b6c02fbc7
   - 68d04cd5d35a
   - 7b4454382d39
+  - b303ce48d7d3
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_fixploidy
@@ -97,6 +99,7 @@ tools:
   - 8f5962c43868
   - bf235558f2cf
   - eed37e76acd1
+  - f85eb1b3d863
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_concat
@@ -174,6 +177,7 @@ tools:
 - name: bcftools_roh
   owner: iuc
   revisions:
+  - 6b8dc8b2e22f
   - acfd6984d130
   - b76adb2f1c51
   - fa65af07ce7d
@@ -217,6 +221,7 @@ tools:
   - 06eaadeffb7d
   - 2c372041ed8c
   - 403553ae19f6
+  - 56b2ff2b3eb0
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_dosage
@@ -240,6 +245,7 @@ tools:
   revisions:
   - 3897eaadfbff
   - 9268b0ad92af
+  - a3e05c1e6c1f
   - bdfdf5f6e950
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -376,6 +382,7 @@ tools:
 - name: vcfdistance
   owner: devteam
   revisions:
+  - 359c94784f55
   - 5822b40f3037
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF

@@ -199,6 +199,7 @@ tools:
   - 71ce24befa24
   - 88c07fc4024c
   - a896b8b7d264
+  - afaa62bfdf28
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: slice_image
