@@ -495,6 +495,7 @@ tools:
   owner: iuc
   revisions:
   - 02fc39c8610d
+  - d8e00c24523d
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: velocyto_cli
